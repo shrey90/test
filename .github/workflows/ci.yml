@@ -1,4 +1,4 @@
-iname: Simple CI Pipeline
+name: Simple CI Pipeline
 
 on:
   push:
